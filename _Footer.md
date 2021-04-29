@@ -1,1 +1,1 @@
-Albert Lahoz Trigueros - DAM2 Escola del Clot - Tutor: Jordi Binefa
+Albert Lahoz Trigueros - DAM2 Escola del Clot 2021 - Tutor: Jordi Binefa
