@@ -6,10 +6,12 @@ El sistema controlaria la qualitat de l’Aire i la temperatura d’un espai tan
 Per fer-ho es necessitarien un conjunt de plaques amb sensors de qualitat de l’aire i temperatura que a través de una xarxa Wifi i el protocol MQTT publiquen les dades a Firebase.
 El terminal Android esta connectat al rerefons de Firebase i d’aquesta manera es pot controlar amb el telèfon la informació dels sensors i es reben notificacions quan calgui ventilar un espai.
 ## Tecnologia emprada
-Esp32 -> Sensors de captació de dades. HARDWARE del sistema
-Node-red -> Captació de dades pseudoaleatòries per simulacions.
-Google Firebase -> Rerefons i Base de dades. BACK END del sistema
-Android -> Recepció de dades i alertes per ventilar la sala. DASHBOARD del sistema
+_Esp32 _-> Sensors de captació de dades. HARDWARE del sistema
+_Node-red_ -> Captació de dades pseudoaleatòries per simulacions.
+_Firebase _-> Rerefons i Base de dades. BACK END del sistema
+_Android _-> Recepció de dades i alertes per ventilar la sala. DASHBOARD del sistema
+### Placa de Sensors
+
 
 
 
