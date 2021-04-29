@@ -11,7 +11,7 @@ _Node-red_ -> Captació de dades pseudoaleatòries per simulacions.
 _Firebase _-> Rerefons i Base de dades. BACK END del sistema
 _Android _-> Recepció de dades i alertes per ventilar la sala. DASHBOARD del sistema
 ### Placa de Sensors
-
-
+![Placa de Sensors](https://drive.google.com/file/d/1fVOW-38hCRsvDE7OjIRUpHAE4K0-wM54/view?usp=sharing)
+![Placa- Posterior](https://drive.google.com/file/d/1J6-dh31YNpCkhV9Sr9Zpr1IPzIwsCcPv/view?usp=sharing)
 
 
