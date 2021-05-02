@@ -11,7 +11,5 @@ _Node-red_ -> Captació de dades pseudoaleatòries per simulacions.
 _Firebase _-> Rerefons i Base de dades. BACK END del sistema
 _Android _-> Recepció de dades i alertes per ventilar la sala. DASHBOARD del sistema
 ### Placa de Sensors
-![Placa de Sensors](https://drive.google.com/file/d/1fVOW-38hCRsvDE7OjIRUpHAE4K0-wM54/view?usp=sharing)
-![Placa- Posterior](https://drive.google.com/file/d/1J6-dh31YNpCkhV9Sr9Zpr1IPzIwsCcPv/view?usp=sharing)
-
-
+![Placa VirKO](https://firebasestorage.googleapis.com/v0/b/airqualityproj.appspot.com/o/Imatges%2FWhatsApp%20Image%202021-04-29%20at%2019.48.18.jpeg?alt=media&token=e8932227-e49a-48ed-8b29-6f27d9342041)
+![Placa VirKO posterior](https://firebasestorage.googleapis.com/v0/b/airqualityproj.appspot.com/o/Imatges%2FWhatsApp%20Image%202021-04-29%20at%2019.48.40.jpeg?alt=media&token=38d81064-343d-4b9d-bd28-59357848b8db)
