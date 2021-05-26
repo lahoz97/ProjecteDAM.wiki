@@ -5,4 +5,4 @@ Ara et toca a tu!, prova de primera ma el meu projecte.
 
 [Grafana](http://iot.airqualityproject.com:3000/d/XKZKFR3Mk/airquality-dashboard?orgId=1&refresh=5s)
 
-convidat/convidat
+`convidat/convidat`
