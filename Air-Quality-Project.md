@@ -14,6 +14,6 @@ _InfluxDB_->  Base de dades. BACK END del sistema
 
 _Grafana_ ->   Panell de visualització de dades
 
-_Mosquitto ->   Configuració del meu propi broker MQTTS
+_Mosquitto_ ->   Configuració del meu propi broker MQTTS
 
 _Android_ ->  WebApp per visualitzar dades des de dispositiius Mòbils
