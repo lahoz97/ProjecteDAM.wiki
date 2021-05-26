@@ -18,3 +18,5 @@ _Mosquitto_ ->   Configuració del meu propi broker MQTTS
 
 _Android_ ->  WebApp per visualitzar dades des de dispositiius Mòbils
 
+`Tip: pots anar a la pàgina TEST d'aquesta wiki i probar els panells amb dades en temps real`
+
